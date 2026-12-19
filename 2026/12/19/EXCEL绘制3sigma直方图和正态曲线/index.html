@@ -77,7 +77,7 @@
 
 
 
-
+<link rel="stylesheet" href="/css/waline.css">
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
@@ -254,74 +254,34 @@
 <span id="more"></span>
 
 <h2 id="第一步：汇总原始数据"><a href="#第一步：汇总原始数据" class="headerlink" title="第一步：汇总原始数据"></a>第一步：汇总原始数据</h2><p>为了演示方便，我在EXCEL中生成了100个随机数，放在了B2:CW2；</p>
-<div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">=RANDBETWEEN(1000,9000)/100</span><br></pre></td></tr></table></figure></div>
-<p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/261219_1.jpg"
-                      alt="插入图片"
-                ></p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">=RANDBETWEEN(1000,9000)/100</span><br></pre></td></tr></table></figure>
+<p><img src="/assets/images/261219_1.jpg" alt="插入图片"></p>
 <h2 id="第二步：计算3σ数据"><a href="#第二步：计算3σ数据" class="headerlink" title="第二步：计算3σ数据"></a>第二步：计算3σ数据</h2><p>原始数据在B2:CW2，在CX2用函数计算均值，在CY2用函数计算标准差；</p>
-<div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">=AVERAGE(B2:CW2)</span><br><span class="line">=STDEV.S(B2:CW2)</span><br></pre></td></tr></table></figure></div>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">=AVERAGE(B2:CW2)</span><br><span class="line">=STDEV.S(B2:CW2)</span><br></pre></td></tr></table></figure>
 <p>在CZ2~DH2计算μ±1σ、μ±2σ、μ±3σ的取值范围、频数、频率；</p>
-<div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">=TEXT((CX2-(1*CY2)),&quot;0.00&quot;)&amp;&quot;~&quot;&amp;TEXT((CX2+(1*CY2)),&quot;0.00&quot;)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;CX2-(1*CY2),B2:CW2,&quot;&lt;=&quot;&amp;CX2+(1*CY2))</span><br><span class="line">=DA2/COUNTA(B2:CW2)</span><br><span class="line">=TEXT((CX2-(2*CY2)),&quot;0.00&quot;)&amp;&quot;~&quot;&amp;TEXT((CX2+(2*CY2)),&quot;0.00&quot;)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;CX2-(2*CY2),B2:CW2,&quot;&lt;=&quot;&amp;CX2+(2*CY2))</span><br><span class="line">=DD2/COUNTA(B2:CW2)</span><br><span class="line">=TEXT((CX2-(3*CY2)),&quot;0.00&quot;)&amp;&quot;~&quot;&amp;TEXT((CX2+(3*CY2)),&quot;0.00&quot;)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;CX2-(3*CY2),B2:CW2,&quot;&lt;=&quot;&amp;CX2+(3*CY2))</span><br><span class="line">=DG2/COUNTA(B2:CW2)</span><br></pre></td></tr></table></figure></div>
-<p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/261219_2.jpg"
-                      alt="插入图片"
-                ></p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br></pre></td><td class="code"><pre><span class="line">=TEXT((CX2-(1*CY2)),&quot;0.00&quot;)&amp;&quot;~&quot;&amp;TEXT((CX2+(1*CY2)),&quot;0.00&quot;)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;CX2-(1*CY2),B2:CW2,&quot;&lt;=&quot;&amp;CX2+(1*CY2))</span><br><span class="line">=DA2/COUNTA(B2:CW2)</span><br><span class="line">=TEXT((CX2-(2*CY2)),&quot;0.00&quot;)&amp;&quot;~&quot;&amp;TEXT((CX2+(2*CY2)),&quot;0.00&quot;)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;CX2-(2*CY2),B2:CW2,&quot;&lt;=&quot;&amp;CX2+(2*CY2))</span><br><span class="line">=DD2/COUNTA(B2:CW2)</span><br><span class="line">=TEXT((CX2-(3*CY2)),&quot;0.00&quot;)&amp;&quot;~&quot;&amp;TEXT((CX2+(3*CY2)),&quot;0.00&quot;)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;CX2-(3*CY2),B2:CW2,&quot;&lt;=&quot;&amp;CX2+(3*CY2))</span><br><span class="line">=DG2/COUNTA(B2:CW2)</span><br></pre></td></tr></table></figure>
+<p><img src="/assets/images/261219_2.jpg" alt="插入图片"></p>
 <h2 id="第三步：绘图前准备"><a href="#第三步：绘图前准备" class="headerlink" title="第三步：绘图前准备"></a>第三步：绘图前准备</h2><p>要画3σ的直方图，需要把数据先分成若干块，±1σ最少两组、±2σ最少两组、±3σ最少两组，3σ范围内的至少是6的倍数，我用12组，再加上超出±3σ的最少两组，也就是需要准备14个组，那就需要15个点，DJ2到DX2放置这15个点，用来划分14个组；</p>
 <p>CX2是均值，CY2是标准差，那么第一个点放置数据的下限，我们再算3sigma，那我放了10倍σ，应该是能覆盖下限；第二个点放置数据μ-3σ的值；第三个点放置第二个点加上6倍σ除以12，以此类推到到第十四个点，刚好也是μ+3σ的值；第十五个点和第一个点想法一样，放置数据的上限。</p>
-<div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line">=CX2-(10*CY2)</span><br><span class="line">=CX2-(3*CY2)</span><br><span class="line">=DK2+((6*CY2)/12)</span><br><span class="line">=DL2+((6*CY2)/12)</span><br><span class="line">=DM2+((6*CY2)/12)</span><br><span class="line">=DN2+((6*CY2)/12)</span><br><span class="line">=DO2+((6*CY2)/12)</span><br><span class="line">=DP2+((6*CY2)/12)</span><br><span class="line">=DQ2+((6*CY2)/12)</span><br><span class="line">=DR2+((6*CY2)/12)</span><br><span class="line">=DS2+((6*CY2)/12)</span><br><span class="line">=DT2+((6*CY2)/12)</span><br><span class="line">=DU2+((6*CY2)/12)</span><br><span class="line">=DV2+((6*CY2)/12)</span><br><span class="line">=CX2+(10*CY2)</span><br></pre></td></tr></table></figure></div>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line">=CX2-(10*CY2)</span><br><span class="line">=CX2-(3*CY2)</span><br><span class="line">=DK2+((6*CY2)/12)</span><br><span class="line">=DL2+((6*CY2)/12)</span><br><span class="line">=DM2+((6*CY2)/12)</span><br><span class="line">=DN2+((6*CY2)/12)</span><br><span class="line">=DO2+((6*CY2)/12)</span><br><span class="line">=DP2+((6*CY2)/12)</span><br><span class="line">=DQ2+((6*CY2)/12)</span><br><span class="line">=DR2+((6*CY2)/12)</span><br><span class="line">=DS2+((6*CY2)/12)</span><br><span class="line">=DT2+((6*CY2)/12)</span><br><span class="line">=DU2+((6*CY2)/12)</span><br><span class="line">=DV2+((6*CY2)/12)</span><br><span class="line">=CX2+(10*CY2)</span><br></pre></td></tr></table></figure>
 
 <p>DY2到EL这14个格子放置上面十四个组的频数，前后范围就由上面15个点来确定，需要注意大于等于或小于等于号的使用，放置漏算和重复计算数据；</p>
-<div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DJ2,B2:CW2,&quot;&lt;&quot;&amp;DK2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DK2,B2:CW2,&quot;&lt;&quot;&amp;DL2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DL2,B2:CW2,&quot;&lt;&quot;&amp;DM2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DM2,B2:CW2,&quot;&lt;&quot;&amp;DN2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DN2,B2:CW2,&quot;&lt;&quot;&amp;DO2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DO2,B2:CW2,&quot;&lt;&quot;&amp;DP2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DP2,B2:CW2,&quot;&lt;&quot;&amp;DQ2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DQ2,B2:CW2,&quot;&lt;&quot;&amp;DR2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DR2,B2:CW2,&quot;&lt;&quot;&amp;DS2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DS2,B2:CW2,&quot;&lt;&quot;&amp;DT2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DT2,B2:CW2,&quot;&lt;&quot;&amp;DU2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DU2,B2:CW2,&quot;&lt;&quot;&amp;DV2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DV2,B2:CW2,&quot;&lt;&quot;&amp;DW2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DW2,B2:CW2,&quot;&lt;=&quot;&amp;DX2)</span><br></pre></td></tr></table></figure></div>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br></pre></td><td class="code"><pre><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DJ2,B2:CW2,&quot;&lt;&quot;&amp;DK2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DK2,B2:CW2,&quot;&lt;&quot;&amp;DL2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DL2,B2:CW2,&quot;&lt;&quot;&amp;DM2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DM2,B2:CW2,&quot;&lt;&quot;&amp;DN2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DN2,B2:CW2,&quot;&lt;&quot;&amp;DO2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DO2,B2:CW2,&quot;&lt;&quot;&amp;DP2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DP2,B2:CW2,&quot;&lt;&quot;&amp;DQ2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DQ2,B2:CW2,&quot;&lt;&quot;&amp;DR2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DR2,B2:CW2,&quot;&lt;&quot;&amp;DS2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DS2,B2:CW2,&quot;&lt;&quot;&amp;DT2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DT2,B2:CW2,&quot;&lt;&quot;&amp;DU2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DU2,B2:CW2,&quot;&lt;&quot;&amp;DV2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DV2,B2:CW2,&quot;&lt;&quot;&amp;DW2)</span><br><span class="line">=COUNTIFS(B2:CW2,&quot;&gt;=&quot;&amp;DW2,B2:CW2,&quot;&lt;=&quot;&amp;DX2)</span><br></pre></td></tr></table></figure>
 
 <p>EM到EZ这14个格子放置上面十四个组的概率密度，参数是那15个点里的后14个点、平均数和标准差</p>
-<div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line">=NORM.DIST(DJ2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DK2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DL2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DM2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DN2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DO2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DP2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DQ2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DR2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DS2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DT2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DU2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DV2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DW2,$CX$2,$CY$2,FALSE)</span><br><span class="line"></span><br></pre></td></tr></table></figure></div>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br></pre></td><td class="code"><pre><span class="line">=NORM.DIST(DJ2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DK2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DL2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DM2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DN2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DO2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DP2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DQ2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DR2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DS2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DT2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DU2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DV2,$CX$2,$CY$2,FALSE)</span><br><span class="line">=NORM.DIST(DW2,$CX$2,$CY$2,FALSE)</span><br><span class="line"></span><br></pre></td></tr></table></figure>
 
-<p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/261219_3.jpg"
-                      alt="插入图片"
-                ></p>
+<p><img src="/assets/images/261219_3.jpg" alt="插入图片"></p>
 <p>到此准备活动就完成了。</p>
 <h2 id="第四步：绘图"><a href="#第四步：绘图" class="headerlink" title="第四步：绘图"></a>第四步：绘图</h2><p>随便先选择一点数，插入一个簇状柱形图，数据后续还有修改；</p>
-<p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/261219_4.jpg"
-                      alt="插入图片"
-                ></p>
+<p><img src="/assets/images/261219_4.jpg" alt="插入图片"></p>
 <p>在插入的图表中右击，选择数据，轴标签里选择15个点的后14个点，系列里添加两项，一项是频数，选上一步计算的14个频数，一项是概率密度，选上一步计算的14个概率密度，点击确定；</p>
-<p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/261219_5.jpg"
-                      alt="插入图片"
-                ></p>
-<p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/261219_6.jpg"
-                      alt="插入图片"
-                ></p>
+<p><img src="/assets/images/261219_5.jpg" alt="插入图片"></p>
+<p><img src="/assets/images/261219_6.jpg" alt="插入图片"></p>
 <p>在图表上右击，更改图表类型，组合图里，把概率密度改成折线图；</p>
-<p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/261219_7.jpg"
-                      alt="插入图片"
-                ></p>
+<p><img src="/assets/images/261219_7.jpg" alt="插入图片"></p>
 <p>在图表中双击这条折线，打开的属性里，选择系列绘制在次坐标轴和平滑线两处设置；</p>
-<p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/261219_8.jpg"
-                      alt="插入图片"
-                ></p>
+<p><img src="/assets/images/261219_8.jpg" alt="插入图片"></p>
 <p>绘制完成。</p>
 
     </div>
@@ -355,6 +315,7 @@
 
 
 
+    <div class="comments" id="waline"></div>
 </div>
   </main>
 
@@ -390,6 +351,8 @@
 <noscript>
   <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
 </noscript>
+<script class="next-config" data-name="waline" type="application/json">{"enable":true,"serverURL":"https://my-waline.onrender.com","lang":"zh-CN","path":null,"dark":null,"requiredMeta":["nick","mail"],"meta":["nick","mail","link"],"commentSorting":"latest","pageSize":10,"wordLimit":0,"emoji":null,"reaction":false,"login":false,"recaptchaV3Key":null,"turnstileKey":null}</script>
+<script src="/js/third-party/comments/waline.js" defer></script>
 
 </body>
 </html>

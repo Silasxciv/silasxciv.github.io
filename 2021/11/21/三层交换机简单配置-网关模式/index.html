@@ -72,7 +72,7 @@
 
 
 
-
+<link rel="stylesheet" href="/css/waline.css">
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
@@ -259,26 +259,11 @@
 <h3 id="3-怎么理解默认网关？"><a href="#3-怎么理解默认网关？" class="headerlink" title="3. 怎么理解默认网关？"></a>3. 怎么理解默认网关？</h3><p>网关的作用是连接两个不同的网络范围，网关就是路由，当设备需要连接其他网络时，会将数据通过网关，传递到其他网络中。</p>
 <h3 id="4-二层交换机和三层交换机的区别？"><a href="#4-二层交换机和三层交换机的区别？" class="headerlink" title="4. 二层交换机和三层交换机的区别？"></a>4. 二层交换机和三层交换机的区别？</h3><p>二层交换机通常用来在同一网络范围内转发数据，三层交换机相当于增加了路由功能的二层交换机，能在不同网络内转发数据。</p>
 <h3 id="5-三层交换机配置-网关模式"><a href="#5-三层交换机配置-网关模式" class="headerlink" title="5. 三层交换机配置-网关模式"></a>5. 三层交换机配置-网关模式</h3><p>大致了解上述信息，就可以开始简单的使用网关来配置三层交换机了。</p>
-<p>以Cisco的<a class="link"   target="_blank" rel="noopener" href="https://www.netacad.com/zh-hans/courses/packet-tracer" >模拟软件<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a>为例，建立一台名为L2-Switch1的交换机，连接两台IP地址为192.168.1.x网络的计算机(任意电口都可以)，建立一台名为L2-Switch2的交换机，连接两台IP地址为192.168.2.x网络的计算机(任意电口都可以)，将L2-Switch1交换机任意电口连接到L3-Switch交换机的1口，将L2-Switch2交换机任意电口连接到L3-Switch交换机的2口。<br><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/211121_1.jpg"
-                     
-                ><br>此时，相同网络内的计算机可以相互ping通，不同网络的计算机不能ping通。</p>
-<p>进入L3-Switch交换机的配置界面，键入命令：<br><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/211121_2.jpg"
-                     
-                ></p>
-<div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br></pre></td><td class="code"><pre><span class="line">en  </span><br><span class="line">conf t  </span><br><span class="line">no aaa new-model  	</span><br><span class="line">no ip domain-lookup  </span><br><span class="line">ip routing  </span><br><span class="line">no spanning-tree vlan 1  </span><br><span class="line">int f 0/1  </span><br><span class="line">no switchport  	</span><br><span class="line">no sh	 </span><br><span class="line">ip addr 192.168.1.253 255.255.255.0  </span><br><span class="line">exit  </span><br><span class="line">int f 0/2  </span><br><span class="line">no switchport	 </span><br><span class="line">no sh	 </span><br><span class="line">ip addr 192.168.2.253 255.255.255.0  </span><br><span class="line">exit  </span><br><span class="line">router rip  </span><br><span class="line"> version 2  </span><br><span class="line"> timers basic 1 180 0 240  </span><br><span class="line"> network 192.168.1.0  </span><br><span class="line"> network 192.168.2.0  </span><br><span class="line">end  </span><br><span class="line">wr  </span><br></pre></td></tr></table></figure></div>
+<p>以Cisco的<a target="_blank" rel="noopener" href="https://www.netacad.com/zh-hans/courses/packet-tracer">模拟软件</a>为例，建立一台名为L2-Switch1的交换机，连接两台IP地址为192.168.1.x网络的计算机(任意电口都可以)，建立一台名为L2-Switch2的交换机，连接两台IP地址为192.168.2.x网络的计算机(任意电口都可以)，将L2-Switch1交换机任意电口连接到L3-Switch交换机的1口，将L2-Switch2交换机任意电口连接到L3-Switch交换机的2口。<br><img src="/assets/images/211121_1.jpg"><br>此时，相同网络内的计算机可以相互ping通，不同网络的计算机不能ping通。</p>
+<p>进入L3-Switch交换机的配置界面，键入命令：<br><img src="/assets/images/211121_2.jpg"></p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br><span class="line">7</span><br><span class="line">8</span><br><span class="line">9</span><br><span class="line">10</span><br><span class="line">11</span><br><span class="line">12</span><br><span class="line">13</span><br><span class="line">14</span><br><span class="line">15</span><br><span class="line">16</span><br><span class="line">17</span><br><span class="line">18</span><br><span class="line">19</span><br><span class="line">20</span><br><span class="line">21</span><br><span class="line">22</span><br><span class="line">23</span><br></pre></td><td class="code"><pre><span class="line">en  </span><br><span class="line">conf t  </span><br><span class="line">no aaa new-model  	</span><br><span class="line">no ip domain-lookup  </span><br><span class="line">ip routing  </span><br><span class="line">no spanning-tree vlan 1  </span><br><span class="line">int f 0/1  </span><br><span class="line">no switchport  	</span><br><span class="line">no sh	 </span><br><span class="line">ip addr 192.168.1.253 255.255.255.0  </span><br><span class="line">exit  </span><br><span class="line">int f 0/2  </span><br><span class="line">no switchport	 </span><br><span class="line">no sh	 </span><br><span class="line">ip addr 192.168.2.253 255.255.255.0  </span><br><span class="line">exit  </span><br><span class="line">router rip  </span><br><span class="line"> version 2  </span><br><span class="line"> timers basic 1 180 0 240  </span><br><span class="line"> network 192.168.1.0  </span><br><span class="line"> network 192.168.2.0  </span><br><span class="line">end  </span><br><span class="line">wr  </span><br></pre></td></tr></table></figure>
 
-<p>在L2-Switch1交换机上的两台电脑内设置上述192.168.1.253的默认网关，在L2-Switch2交换机上的电脑内设置192.168.2.253的默认网关，就能够实现跨网络的计算机互相访问。<br><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/211121_3.jpg"
-                     
-                ></p>
+<p>在L2-Switch1交换机上的两台电脑内设置上述192.168.1.253的默认网关，在L2-Switch2交换机上的电脑内设置192.168.2.253的默认网关，就能够实现跨网络的计算机互相访问。<br><img src="/assets/images/211121_3.jpg"></p>
 
     </div>
 
@@ -314,6 +299,7 @@
 
 
 
+    <div class="comments" id="waline"></div>
 </div>
   </main>
 
@@ -349,6 +335,8 @@
 <noscript>
   <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
 </noscript>
+<script class="next-config" data-name="waline" type="application/json">{"enable":true,"serverURL":"https://my-waline.onrender.com","lang":"zh-CN","path":null,"dark":null,"requiredMeta":["nick","mail"],"meta":["nick","mail","link"],"commentSorting":"latest","pageSize":10,"wordLimit":0,"emoji":null,"reaction":false,"login":false,"recaptchaV3Key":null,"turnstileKey":null}</script>
+<script src="/js/third-party/comments/waline.js" defer></script>
 
 </body>
 </html>

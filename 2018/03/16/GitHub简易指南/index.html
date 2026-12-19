@@ -70,7 +70,7 @@
 
 
 
-
+<link rel="stylesheet" href="/css/waline.css">
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
@@ -249,42 +249,37 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/180316.jpg"
-                     
-                ><br>前几天知名帅哥stormzhang在其公众号共享了一份程序员大礼包，<br>即各种教程的PDF文档，其中有一篇《从0开始学习GitHub系列》，<br>记录其中的常用命令行指令，以便日后查阅。</p>
+    <div class="post-body" itemprop="articleBody"><p><img src="/assets/images/180316.jpg"><br>前几天知名帅哥stormzhang在其公众号共享了一份程序员大礼包，<br>即各种教程的PDF文档，其中有一篇《从0开始学习GitHub系列》，<br>记录其中的常用命令行指令，以便日后查阅。</p>
 <span id="more"></span>
 <h2 id="GitHub和Git的区别"><a href="#GitHub和Git的区别" class="headerlink" title="GitHub和Git的区别"></a>GitHub和Git的区别</h2><p>GitHub是一个基于Git的开源代码托管社区，即可以通过Git来将代码上传到GitHub云端，或者将GitHub云端的程序下载到本地进行修改的一个服务。<br>Git是一个分布式版本控制器，即一个代码管理工具，用法如同步代码、查看更改、代码还原等。用前需安装。</p>
-<h2 id="Git本地命令"><a href="#Git本地命令" class="headerlink" title="Git本地命令"></a>Git本地命令</h2><div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git init   <span class="comment">#初始化Git仓库</span></span><br></pre></td></tr></table></figure></div>
-<div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git status   <span class="comment">#查看Git仓库当前状态</span></span><br></pre></td></tr></table></figure></div>
-<div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git add readme.md    <span class="comment">#将readme.md文件放入暂存区，等待提交</span></span><br></pre></td></tr></table></figure></div>
-<div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git commit -m <span class="string">&quot;first&quot;</span>    <span class="comment">#提交暂存区的文件，并注释为first，-m代表提交信息</span></span><br></pre></td></tr></table></figure></div>
-<div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git <span class="built_in">log</span>   <span class="comment">#查看所有提交记录</span></span><br></pre></td></tr></table></figure></div>
-<div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git branch develop   <span class="comment">#新建名为develop的分支</span></span><br></pre></td></tr></table></figure></div>
-<div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git checkout develop   <span class="comment">#切换到develop分支</span></span><br></pre></td></tr></table></figure></div>
-<div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git checkout -b develop   <span class="comment">#新建的同时转到develop分支</span></span><br></pre></td></tr></table></figure></div>
-<div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git merge develop    <span class="comment">#将develop分支合并到当前分支</span></span><br></pre></td></tr></table></figure></div>
-<div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git branch -d develop   <span class="comment">#删除develop分支</span></span><br></pre></td></tr></table></figure></div>
-<div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git branch -D develop   <span class="comment">#强制删除develop分支</span></span><br></pre></td></tr></table></figure></div>
-<div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git tag v1.0   <span class="comment">#贴一个名为v1.0的标签</span></span><br></pre></td></tr></table></figure></div>
-<div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git checkout v1.0   <span class="comment">#切换到v1.0标签</span></span><br></pre></td></tr></table></figure></div>
+<h2 id="Git本地命令"><a href="#Git本地命令" class="headerlink" title="Git本地命令"></a>Git本地命令</h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git init   <span class="comment">#初始化Git仓库</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git status   <span class="comment">#查看Git仓库当前状态</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git add readme.md    <span class="comment">#将readme.md文件放入暂存区，等待提交</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git commit -m <span class="string">&quot;first&quot;</span>    <span class="comment">#提交暂存区的文件，并注释为first，-m代表提交信息</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git <span class="built_in">log</span>   <span class="comment">#查看所有提交记录</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git branch develop   <span class="comment">#新建名为develop的分支</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git checkout develop   <span class="comment">#切换到develop分支</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git checkout -b develop   <span class="comment">#新建的同时转到develop分支</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git merge develop    <span class="comment">#将develop分支合并到当前分支</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git branch -d develop   <span class="comment">#删除develop分支</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git branch -D develop   <span class="comment">#强制删除develop分支</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git tag v1.0   <span class="comment">#贴一个名为v1.0的标签</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git checkout v1.0   <span class="comment">#切换到v1.0标签</span></span><br></pre></td></tr></table></figure>
 
-<h2 id="Git同步命令"><a href="#Git同步命令" class="headerlink" title="Git同步命令"></a>Git同步命令</h2><div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ ssh-keygen -t rsa   <span class="comment">#生成密钥</span></span><br></pre></td></tr></table></figure></div>
+<h2 id="Git同步命令"><a href="#Git同步命令" class="headerlink" title="Git同步命令"></a>Git同步命令</h2><figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ ssh-keygen -t rsa   <span class="comment">#生成密钥</span></span><br></pre></td></tr></table></figure>
 <p>通过密钥链接本地与GitHub仓库，连按三次回车，生成密钥id_rsa和公钥id_rsa.pub，将公钥添加到GitHub。</p>
-<div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">git config —global user.name <span class="string">&quot;用户名&quot;</span></span><br><span class="line">git config —global user.email <span class="string">&quot;邮箱&quot;</span></span><br></pre></td></tr></table></figure></div>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br></pre></td><td class="code"><pre><span class="line">git config —global user.name <span class="string">&quot;用户名&quot;</span></span><br><span class="line">git config —global user.email <span class="string">&quot;邮箱&quot;</span></span><br></pre></td></tr></table></figure>
 <p>设置自己的用户名与邮箱，信息会出现在所有的提交记录里。</p>
-<div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git push origin master   <span class="comment">#将本地代码推到GitHub中默认分支</span></span><br></pre></td></tr></table></figure></div>
-<div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git pull origin master   <span class="comment">#将GitHub默认分支中代码更新到本地</span></span><br></pre></td></tr></table></figure></div>
-<div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">$ git diff   <span class="comment">#查看当前文件和暂存区文件差异，</span></span><br><span class="line">$ git diff &lt;<span class="variable">$id1</span>&gt; &lt;<span class="variable">$id2</span>&gt;   <span class="comment">#比较两次提交之间的差异</span></span><br><span class="line">$ git diff &lt;branch1&gt;..&lt;branch2&gt;   <span class="comment">#在两个分支之间比较</span></span><br><span class="line">$ git diff --staged   <span class="comment">#比较暂存区和版本库差异</span></span><br></pre></td></tr></table></figure></div>
-<div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git stash   <span class="comment">#暂存没有提交的代码</span></span><br></pre></td></tr></table></figure></div>
-<div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git stash list   <span class="comment">#查看暂存区记录</span></span><br></pre></td></tr></table></figure></div>
-<div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git stash   <span class="comment">#查看暂存区记录</span></span><br></pre></td></tr></table></figure></div>
-<div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git stash apply   <span class="comment">#还原代码</span></span><br></pre></td></tr></table></figure></div>
-<div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git stash drop   <span class="comment">#删除暂存区记录</span></span><br></pre></td></tr></table></figure></div>
-<div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git stash clear   <span class="comment">#清空所有暂存区记录</span></span><br></pre></td></tr></table></figure></div>
-<div class="code-container" data-rel="Bash"><figure class="iseeu highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git rebase featureA   <span class="comment">#合并代码</span></span><br></pre></td></tr></table></figure></div>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git push origin master   <span class="comment">#将本地代码推到GitHub中默认分支</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git pull origin master   <span class="comment">#将GitHub默认分支中代码更新到本地</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">$ git diff   <span class="comment">#查看当前文件和暂存区文件差异，</span></span><br><span class="line">$ git diff &lt;<span class="variable">$id1</span>&gt; &lt;<span class="variable">$id2</span>&gt;   <span class="comment">#比较两次提交之间的差异</span></span><br><span class="line">$ git diff &lt;branch1&gt;..&lt;branch2&gt;   <span class="comment">#在两个分支之间比较</span></span><br><span class="line">$ git diff --staged   <span class="comment">#比较暂存区和版本库差异</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git stash   <span class="comment">#暂存没有提交的代码</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git stash list   <span class="comment">#查看暂存区记录</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git stash   <span class="comment">#查看暂存区记录</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git stash apply   <span class="comment">#还原代码</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git stash drop   <span class="comment">#删除暂存区记录</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git stash clear   <span class="comment">#清空所有暂存区记录</span></span><br></pre></td></tr></table></figure>
+<figure class="highlight bash"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">$ git rebase featureA   <span class="comment">#合并代码</span></span><br></pre></td></tr></table></figure>
 
 <h2 id="GitHub简单用法"><a href="#GitHub简单用法" class="headerlink" title="GitHub简单用法"></a>GitHub简单用法</h2><ol>
 <li>创建仓库；</li>
@@ -329,6 +324,7 @@
 
 
 
+    <div class="comments" id="waline"></div>
 </div>
   </main>
 
@@ -364,6 +360,8 @@
 <noscript>
   <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
 </noscript>
+<script class="next-config" data-name="waline" type="application/json">{"enable":true,"serverURL":"https://my-waline.onrender.com","lang":"zh-CN","path":null,"dark":null,"requiredMeta":["nick","mail"],"meta":["nick","mail","link"],"commentSorting":"latest","pageSize":10,"wordLimit":0,"emoji":null,"reaction":false,"login":false,"recaptchaV3Key":null,"turnstileKey":null}</script>
+<script src="/js/third-party/comments/waline.js" defer></script>
 
 </body>
 </html>

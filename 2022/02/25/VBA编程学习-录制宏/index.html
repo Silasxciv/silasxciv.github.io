@@ -75,7 +75,7 @@
 
 
 
-
+<link rel="stylesheet" href="/css/waline.css">
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
@@ -256,49 +256,19 @@
     
     <div class="post-body" itemprop="articleBody"><p>Excel中的<strong>宏</strong>指可以通过调用，执行多个动作的VBA（Visual Basic for Applocation）代码；英文全称为macro-assemblers，指可以将一系列计算机指令作为一个能实现复杂要求程序;简写为macro，由宏观（macroscopical）引申翻译为宏。</p>
 <span id="more"></span>
-<p><strong>录制宏</strong>能将击键和鼠标单击操作翻译并存储为VBA代码，之后可以在需要时复现动作。按钮在Excel的「开发工具」选项卡中；<br><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/220225_1.jpg"
-                     
-                ></p>
-<h3 id="宏的录制"><a href="#宏的录制" class="headerlink" title="宏的录制"></a>宏的录制</h3><p>以如下表格为例，录制一个宏：<br><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/220225_2.jpg"
-                     
-                ></p>
+<p><strong>录制宏</strong>能将击键和鼠标单击操作翻译并存储为VBA代码，之后可以在需要时复现动作。按钮在Excel的「开发工具」选项卡中；<br><img src="/assets/images/220225_1.jpg"></p>
+<h3 id="宏的录制"><a href="#宏的录制" class="headerlink" title="宏的录制"></a>宏的录制</h3><p>以如下表格为例，录制一个宏：<br><img src="/assets/images/220225_2.jpg"></p>
 <ol>
-<li>选中A1单元格，点击选项卡中的「录制宏」，保存在当前工作簿，宏名、快捷键、说明可自定义；<br><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/220225_3.jpg"
-                     
-                ></li>
+<li>选中A1单元格，点击选项卡中的「录制宏」，保存在当前工作簿，宏名、快捷键、说明可自定义；<br><img src="/assets/images/220225_3.jpg"></li>
 <li>选中A5单元格，键入“统计”；</li>
 <li>选中B5单元格，键入“&#x3D;COUNTA(B2:B4)”；</li>
 <li>点击选项卡中的「停止录制」。</li>
 </ol>
 <p>至此，即可完成一个宏的录制。</p>
-<h3 id="宏的使用"><a href="#宏的使用" class="headerlink" title="宏的使用"></a>宏的使用</h3><p>选中任意单元格，在「开发工具」选项卡中打开「宏」，选中宏名，单机「执行」即可自动复现上述动作。<br><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/220225_4.jpg"
-                     
-                ></p>
-<h3 id="宏的代码"><a href="#宏的代码" class="headerlink" title="宏的代码"></a>宏的代码</h3><p>按下Alt+F11，还可以打开编辑器查看代码，在模块1中。<br><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/220225_5.jpg"
-                     
-                ></p>
+<h3 id="宏的使用"><a href="#宏的使用" class="headerlink" title="宏的使用"></a>宏的使用</h3><p>选中任意单元格，在「开发工具」选项卡中打开「宏」，选中宏名，单机「执行」即可自动复现上述动作。<br><img src="/assets/images/220225_4.jpg"></p>
+<h3 id="宏的代码"><a href="#宏的代码" class="headerlink" title="宏的代码"></a>宏的代码</h3><p>按下Alt+F11，还可以打开编辑器查看代码，在模块1中。<br><img src="/assets/images/220225_5.jpg"></p>
 <h3 id="补充（绝对引用和相对引用）"><a href="#补充（绝对引用和相对引用）" class="headerlink" title="补充（绝对引用和相对引用）"></a>补充（绝对引用和相对引用）</h3><p>上述例子中，在任意单元格执行宏时，动作会出现在固定的某个单元格中，这是因为采用了系统默认为的绝对引用；<br>选中Excel的「开发工具」选项卡中的「使用相对引用」按钮，重复上述录制宏步骤，完成的宏即为相对引用；<br>完成后，在不同单元格（如单元格D1）上执行该宏，会发现动作出现在了不同的位置，该位置是以起始单元格A1为原点，叠加录制宏时动作的方向（向上、向下、向左、向右）和距离，而复现的；</p>
-<p>按下Alt+F11查看代码，可以看到绝对引用和相对引用之间代码的区别。<br><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/220225_6.jpg"
-                     
-                ></p>
+<p>按下Alt+F11查看代码，可以看到绝对引用和相对引用之间代码的区别。<br><img src="/assets/images/220225_6.jpg"></p>
 
     </div>
 
@@ -334,6 +304,7 @@
 
 
 
+    <div class="comments" id="waline"></div>
 </div>
   </main>
 
@@ -369,6 +340,8 @@
 <noscript>
   <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
 </noscript>
+<script class="next-config" data-name="waline" type="application/json">{"enable":true,"serverURL":"https://my-waline.onrender.com","lang":"zh-CN","path":null,"dark":null,"requiredMeta":["nick","mail"],"meta":["nick","mail","link"],"commentSorting":"latest","pageSize":10,"wordLimit":0,"emoji":null,"reaction":false,"login":false,"recaptchaV3Key":null,"turnstileKey":null}</script>
+<script src="/js/third-party/comments/waline.js" defer></script>
 
 </body>
 </html>

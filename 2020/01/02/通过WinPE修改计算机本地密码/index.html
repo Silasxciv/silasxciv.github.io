@@ -72,7 +72,7 @@
 
 
 
-
+<link rel="stylesheet" href="/css/waline.css">
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
@@ -254,25 +254,10 @@
 <span id="more"></span>
 <p>原理还算简单，Windows的本地密码保存在一个系统文件里，我们能够通过装在U盘里的WinPE系统，进入一个能读取本地磁盘的界面，这时候通过WinPE里的修改密码软件，通过直接修改这个系统文件，来达到强制修改本地密码的目的。</p>
 <p>注意：<br>WinPE系统需要附带修改密码软件的第三方版，纯净版干净到只能用命令行。<br>计算机BIOS的硬盘模式需要改，Win7版后的WinPE集成有AHCI驱动，XP版本得选IDE模式，RAID On可能需要自行准备驱动，否则进去WinPE无法读取硬盘。</p>
-<p>1.进入WinPE系统<br>把装有WinPE系统的U盘插进电脑USB口，以戴尔为例，开机按F12。<br>成功进入WinPE系统时如下图。<br><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/200102_1.png"
-                     
-                ></p>
-<p>2.打开修改密码软件<br>软件界面如下图。<br><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/200102_2.jpg"
-                     
-                ></p>
+<p>1.进入WinPE系统<br>把装有WinPE系统的U盘插进电脑USB口，以戴尔为例，开机按F12。<br>成功进入WinPE系统时如下图。<br><img src="/assets/images/200102_1.png"></p>
+<p>2.打开修改密码软件<br>软件界面如下图。<br><img src="/assets/images/200102_2.jpg"></p>
 <p>3.将地址栏中盘符修改为新的盘符<br>打开我的电脑，看一下你原本的系统盘，现在的盘符，因为盘符可能会变化。把默认盘符换成新的盘符，如果之前没动过这个文件，那其后的地址不变。</p>
-<p>5.修改密码<br>点击右侧打开，下方会列出磁盘下本地的用户，点击需要修改密码的用户，更改密码，保存更改即可。<br><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/200102_3.jpg"
-                     
-                ></p>
+<p>5.修改密码<br>点击右侧打开，下方会列出磁盘下本地的用户，点击需要修改密码的用户，更改密码，保存更改即可。<br><img src="/assets/images/200102_3.jpg"></p>
 <p>6.完成<br>重启，为防止依旧读取WinPE系统，过程中可拔掉U盘，或者通过设置磁盘启动均可。进入系统后输入新密码即可成功登陆。</p>
 
     </div>
@@ -309,6 +294,7 @@
 
 
 
+    <div class="comments" id="waline"></div>
 </div>
   </main>
 
@@ -344,6 +330,8 @@
 <noscript>
   <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
 </noscript>
+<script class="next-config" data-name="waline" type="application/json">{"enable":true,"serverURL":"https://my-waline.onrender.com","lang":"zh-CN","path":null,"dark":null,"requiredMeta":["nick","mail"],"meta":["nick","mail","link"],"commentSorting":"latest","pageSize":10,"wordLimit":0,"emoji":null,"reaction":false,"login":false,"recaptchaV3Key":null,"turnstileKey":null}</script>
+<script src="/js/third-party/comments/waline.js" defer></script>
 
 </body>
 </html>

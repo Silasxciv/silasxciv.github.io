@@ -72,7 +72,7 @@
 
 
 
-
+<link rel="stylesheet" href="/css/waline.css">
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
@@ -253,29 +253,14 @@
     <div class="post-body" itemprop="articleBody"><p>例如二进制数11111，通过EXCEL先扩展成10bit的二进制数，再首位翻转后，转换成十六进制</p>
 <span id="more"></span>
 <p>首先在EXCEL中键入如下函数，将“11111”的显示转换成“0000011111”的显示。</p>
-<div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">=TEXT(11111,&quot;0000000000&quot;)</span><br></pre></td></tr></table></figure></div>
-<p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/250409_1.jpg"
-                      alt="插入图片"
-                ></p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">=TEXT(11111,&quot;0000000000&quot;)</span><br></pre></td></tr></table></figure>
+<p><img src="/assets/images/250409_1.jpg" alt="插入图片"></p>
 <p>然后在EXCEL中键入如下函数，将“0000011111”的显示首位翻转成“1111100000”的显示。</p>
-<div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">=CONCAT(MID(0000011111,&#123;10,9,8,7,6,5,4,3,2,1&#125;,1))</span><br></pre></td></tr></table></figure></div>
-<p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/250409_2.jpg"
-                      alt="插入图片"
-                ></p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">=CONCAT(MID(0000011111,&#123;10,9,8,7,6,5,4,3,2,1&#125;,1))</span><br></pre></td></tr></table></figure>
+<p><img src="/assets/images/250409_2.jpg" alt="插入图片"></p>
 <p>最后在EXCEL中键入如下函数，将“1111100000”的显示转换成十六进制“3E0”的显示。</p>
-<div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">=DEC2HEX(SUMPRODUCT(--MID(1111100000,ROW(INDIRECT(&quot;1:10&quot;)),1),2^(10-ROW(INDIRECT(&quot;1:10&quot;)))))</span><br></pre></td></tr></table></figure></div>
-<p><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/250409_3.jpg"
-                      alt="插入图片"
-                ></p>
+<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">=DEC2HEX(SUMPRODUCT(--MID(1111100000,ROW(INDIRECT(&quot;1:10&quot;)),1),2^(10-ROW(INDIRECT(&quot;1:10&quot;)))))</span><br></pre></td></tr></table></figure>
+<p><img src="/assets/images/250409_3.jpg" alt="插入图片"></p>
 <hr>
 <p>如果直接使用&#x3D;BIN2HEX(1111100000)函数，则输出为“FFFFFFFFE0”，原因是把首位的1当成了负数标记。</p>
 
@@ -313,6 +298,7 @@
 
 
 
+    <div class="comments" id="waline"></div>
 </div>
   </main>
 
@@ -348,6 +334,8 @@
 <noscript>
   <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
 </noscript>
+<script class="next-config" data-name="waline" type="application/json">{"enable":true,"serverURL":"https://my-waline.onrender.com","lang":"zh-CN","path":null,"dark":null,"requiredMeta":["nick","mail"],"meta":["nick","mail","link"],"commentSorting":"latest","pageSize":10,"wordLimit":0,"emoji":null,"reaction":false,"login":false,"recaptchaV3Key":null,"turnstileKey":null}</script>
+<script src="/js/third-party/comments/waline.js" defer></script>
 
 </body>
 </html>

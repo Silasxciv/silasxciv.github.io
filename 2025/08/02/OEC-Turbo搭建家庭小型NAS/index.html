@@ -70,7 +70,7 @@
 
 
 
-
+<link rel="stylesheet" href="/css/waline.css">
   <noscript>
     <link rel="stylesheet" href="/css/noscript.css">
   </noscript>
@@ -249,7 +249,7 @@
     
     
     
-    <div class="post-body" itemprop="articleBody"><p>在B站上看到有篇用<a class="link"   target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1UAuuzyEZe/?spm_id_from=333.788.top_right_bar_window_history.content.click&vd_source=3e3e11c3c2bdba291315b78beb1be740" >OEC-Turbo搭建NAS<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a>的教程，参考着搭建家庭个人影音库。</p>
+    <div class="post-body" itemprop="articleBody"><p>在B站上看到有篇用<a target="_blank" rel="noopener" href="https://www.bilibili.com/video/BV1UAuuzyEZe/?spm_id_from=333.788.top_right_bar_window_history.content.click&vd_source=3e3e11c3c2bdba291315b78beb1be740">OEC-Turbo搭建NAS</a>的教程，参考着搭建家庭个人影音库。</p>
 <span id="more"></span>
 
 <h2 id="设备介绍"><a href="#设备介绍" class="headerlink" title="设备介绍"></a>设备介绍</h2><table>
@@ -326,12 +326,7 @@
 </ul>
 <ol start="4">
 <li>断开DC电源，把数据线一头连到PC电脑</li>
-<li>先用短接线短接如图的两个触点，再将数据线C口连接到OEC-Turbo<br><img  
-                     lazyload
-                     src="/images/loading.svg"
-                     data-src="/assets/images/250802_1.jpg"
-                      alt="插入图片"
-                ></li>
+<li>先用短接线短接如图的两个触点，再将数据线C口连接到OEC-Turbo<br><img src="/assets/images/250802_1.jpg" alt="插入图片"></li>
 <li>当RKDevTool.exe提示“发现一个MASKROM设备”时，点击执行</li>
 <li>RKDevTool.exe提示“下载完成”后，断开OEC-Turbo上的数据线</li>
 <li>连接OEC-Turbo上的DC电源和网线，设备自动开机</li>
@@ -346,13 +341,13 @@
 <li>根据提示设置Armbian OS的新密码</li>
 <li>根据提示选择默认系统脚本，选择bash即可</li>
 <li>根据提示选择是否创建用户，可不创建</li>
-<li>键入以下命令更新Armbian OS  <div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">apt update</span><br></pre></td></tr></table></figure></div></li>
+<li>键入以下命令更新Armbian OS  <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">apt update</span><br></pre></td></tr></table></figure></li>
 </ol>
 <h2 id="安装CasaOS"><a href="#安装CasaOS" class="headerlink" title="安装CasaOS"></a>安装CasaOS</h2><ol>
-<li>键入以下命令一键安装CasaOS，不需要管5G内存不足的提示（补充1）  <div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">curl -fsSL https://get.casaos.io | sudo bash</span><br></pre></td></tr></table></figure></div></li>
+<li>键入以下命令一键安装CasaOS，不需要管5G内存不足的提示（补充1）  <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">curl -fsSL https://get.casaos.io | sudo bash</span><br></pre></td></tr></table></figure></li>
 <li>在浏览器中键入armbian设备的IP地址，进入CasaOS后台</li>
 <li>点击“开始”，创建用户</li>
-<li>在App Store中键入以下命令（补充2），  <div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">https://play.cuse.eu.org/Cp0204-AppStore-Play.zip</span><br></pre></td></tr></table></figure></div></li>
+<li>在App Store中键入以下命令（补充2），  <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">https://play.cuse.eu.org/Cp0204-AppStore-Play.zip</span><br></pre></td></tr></table></figure></li>
 <li>安装dkTurbo插件，图标变灰即生效，自动更换可用的Docker源</li>
 </ol>
 <h2 id="配置文件共享"><a href="#配置文件共享" class="headerlink" title="配置文件共享"></a>配置文件共享</h2><ol>
@@ -368,7 +363,7 @@
 <li>进入Jellyfin，新建管理员账户</li>
 <li>按门类添加不同的媒体库，点击下一步</li>
 <li>进入Jellyfin控制台，点击“目录”插件</li>
-<li>添加MetaShark插件库  <div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">https://ghfast.top/https://github.com/cxfksword/jellyfin-plugin-metashark/releases/download/manifest/manifest_cn.json</span><br></pre></td></tr></table></figure></div></li>
+<li>添加MetaShark插件库  <figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">https://ghfast.top/https://github.com/cxfksword/jellyfin-plugin-metashark/releases/download/manifest/manifest_cn.json</span><br></pre></td></tr></table></figure></li>
 <li>进入MetaShark插件，点击安装</li>
 <li>进入控制台，重启Jellyfin后，MetaShark状态变为Active</li>
 <li>点击媒体库，勾选所有MetaShark，并去掉其余选项</li>
@@ -378,10 +373,10 @@
 <h2 id="补充"><a href="#补充" class="headerlink" title="补充"></a>补充</h2><h3 id="换源安装Docker"><a href="#换源安装Docker" class="headerlink" title="换源安装Docker"></a>换源安装Docker</h3><pre><code>一键安装CasaOS的过程中会拉取Docker，因为访问的关系，可能拉取失败，依次执行以下指令
 </code></pre>
 <ul>
-<li>设置秘钥<div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">curl -fsSL https://mirrors.aliyun.com/docker-ce/linux/ubuntu/gpg | sudo apt-key add -</span><br></pre></td></tr></table></figure></div></li>
-<li>增加软件源<div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">sudo add-apt-repository \</span><br><span class="line">&quot;deb [arch=amd64] https://mirrors.aliyun.com/docker-ce/linux/ubuntu \</span><br><span class="line">$(lsb_release -cs) \</span><br><span class="line">stable&quot;</span><br></pre></td></tr></table></figure></div></li>
-<li>安装docker<div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin</span><br></pre></td></tr></table></figure></div></li>
-<li>再次安装casaos<div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">curl -fsSL https://get.casaos.io | sudo bash</span><br></pre></td></tr></table></figure></div></li>
+<li>设置秘钥<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">curl -fsSL https://mirrors.aliyun.com/docker-ce/linux/ubuntu/gpg | sudo apt-key add -</span><br></pre></td></tr></table></figure></li>
+<li>增加软件源<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br></pre></td><td class="code"><pre><span class="line">sudo add-apt-repository \</span><br><span class="line">&quot;deb [arch=amd64] https://mirrors.aliyun.com/docker-ce/linux/ubuntu \</span><br><span class="line">$(lsb_release -cs) \</span><br><span class="line">stable&quot;</span><br></pre></td></tr></table></figure></li>
+<li>安装docker<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">sudo apt-get install docker-ce docker-ce-cli containerd.io docker-buildx-plugin docker-compose-plugin</span><br></pre></td></tr></table></figure></li>
+<li>再次安装casaos<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">curl -fsSL https://get.casaos.io | sudo bash</span><br></pre></td></tr></table></figure></li>
 </ul>
 <h3 id="更换应用库地址"><a href="#更换应用库地址" class="headerlink" title="更换应用库地址"></a>更换应用库地址</h3><pre><code>App Store中键入上述应用库时，可能因为访问的关系，添加不上，可先添加以下应用库，再安装dkTurbo插件
 https://play.cuse.eu.org/Cp0204-AppStore-Play-arm64.zip
@@ -389,15 +384,15 @@ https://play.cuse.eu.org/Cp0204-AppStore-Play-arm64.zip
 <h3 id="创建访问用户"><a href="#创建访问用户" class="headerlink" title="创建访问用户"></a>创建访问用户</h3><pre><code>windows访问共享文件夹时需要用户名和密码，需要添加或删除SMB用户
 </code></pre>
 <ul>
-<li>在Armbian OS界面键入以下命令添加admin的用户<div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">useradd admin</span><br></pre></td></tr></table></figure></div></li>
-<li>为admin用户添加密码<div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">smbpasswd -a admin</span><br></pre></td></tr></table></figure></div></li>
-<li>删除admin用户密码<div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">smbpasswd -x admin</span><br></pre></td></tr></table></figure></div></li>
-<li>删除admin用户<div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">userdel admin</span><br></pre></td></tr></table></figure></div></li>
+<li>在Armbian OS界面键入以下命令添加admin的用户<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">useradd admin</span><br></pre></td></tr></table></figure></li>
+<li>为admin用户添加密码<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">smbpasswd -a admin</span><br></pre></td></tr></table></figure></li>
+<li>删除admin用户密码<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">smbpasswd -x admin</span><br></pre></td></tr></table></figure></li>
+<li>删除admin用户<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br></pre></td><td class="code"><pre><span class="line">userdel admin</span><br></pre></td></tr></table></figure></li>
 <li>将&#x2F;etc&#x2F;samba&#x2F;smb.casa.conf文件中的guest ok &#x3D; Yes改为No禁用访客账户</li>
 </ul>
 <h3 id="将Docker数据搬运至SATA硬盘"><a href="#将Docker数据搬运至SATA硬盘" class="headerlink" title="将Docker数据搬运至SATA硬盘"></a>将Docker数据搬运至SATA硬盘</h3><ul>
 <li>在SATA硬盘中新建Docker文件夹</li>
-<li>依次执行如下命令，注意文件路径<div class="code-container" data-rel="Plaintext"><figure class="iseeu highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line">systemctl stop docker.socket</span><br><span class="line">systemctl stop docker</span><br><span class="line">mv /var/lib/docker /mnt/Storage1_sda1/docker</span><br><span class="line">ln -s /mnt/Storage1_sda1/docker /var/lib/docker</span><br><span class="line">systemctl start docker.socket</span><br><span class="line">systemctl start docker</span><br></pre></td></tr></table></figure></div></li>
+<li>依次执行如下命令，注意文件路径<figure class="highlight plaintext"><table><tr><td class="gutter"><pre><span class="line">1</span><br><span class="line">2</span><br><span class="line">3</span><br><span class="line">4</span><br><span class="line">5</span><br><span class="line">6</span><br></pre></td><td class="code"><pre><span class="line">systemctl stop docker.socket</span><br><span class="line">systemctl stop docker</span><br><span class="line">mv /var/lib/docker /mnt/Storage1_sda1/docker</span><br><span class="line">ln -s /mnt/Storage1_sda1/docker /var/lib/docker</span><br><span class="line">systemctl start docker.socket</span><br><span class="line">systemctl start docker</span><br></pre></td></tr></table></figure></li>
 </ul>
 <h3 id="Tailscale内网穿透"><a href="#Tailscale内网穿透" class="headerlink" title="Tailscale内网穿透"></a>Tailscale内网穿透</h3><pre><code>在tailscale主页设置中打开key页面
 获取一个短期90天的authkey
@@ -438,6 +433,7 @@ https://play.cuse.eu.org/Cp0204-AppStore-Play-arm64.zip
 
 
 
+    <div class="comments" id="waline"></div>
 </div>
   </main>
 
@@ -473,6 +469,8 @@ https://play.cuse.eu.org/Cp0204-AppStore-Play-arm64.zip
 <noscript>
   <div class="noscript-warning">Theme NexT works best with JavaScript enabled</div>
 </noscript>
+<script class="next-config" data-name="waline" type="application/json">{"enable":true,"serverURL":"https://my-waline.onrender.com","lang":"zh-CN","path":null,"dark":null,"requiredMeta":["nick","mail"],"meta":["nick","mail","link"],"commentSorting":"latest","pageSize":10,"wordLimit":0,"emoji":null,"reaction":false,"login":false,"recaptchaV3Key":null,"turnstileKey":null}</script>
+<script src="/js/third-party/comments/waline.js" defer></script>
 
 </body>
 </html>
