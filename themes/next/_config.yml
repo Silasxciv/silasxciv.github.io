@@ -748,6 +748,40 @@ utterances:
   # Available values: github-light | github-dark | preferred-color-scheme | github-dark-orange | icy-dark | dark-blue | photon-dark | boxy-light
   theme: github-light
 
+# Waline
+# For more information: https://waline.js.org
+waline:
+  enable: true
+  serverURL: https://my-waline.onrender.com # Waline server URL
+  lang: zh-CN # e.g. zh-CN, en-US
+  # Comment path. Leave empty to use `window.location.pathname`.
+  path:
+  # Dark mode selector, e.g. `body.night-mode`. Leave empty to disable.
+  dark:
+  # Fields visitors must fill in: nick | mail | link
+  requiredMeta:
+    - nick
+    - mail
+  # Fields shown in the comment box: nick | mail | link
+  meta:
+    - nick
+    - mail
+    - link
+  # Comment sorting: latest | oldest | hottest
+  commentSorting: latest
+  # Number of comments per page
+  pageSize: 10
+  # Maximum number of characters, 0 = unlimited
+  wordLimit: 0
+  # Emoji: empty uses the built-in emoji, or a preset/CDN URL, or a list of URLs
+  emoji:
+  # Reaction: false | true | list of image URLs
+  reaction: false
+  # Login required: false | true | enable
+  login: false
+  recaptchaV3Key:
+  turnstileKey:
+
 # Isso
 # For more information: https://isso-comments.de
 isso: # <data_isso>
